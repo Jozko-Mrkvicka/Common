@@ -44,8 +44,8 @@ __MWOPC_PART_BEGIN__ /metadata/coreProperties.xml
   <dcterms:created xsi:type="dcterms:W3CDTF">2019-03-08T21:00:14Z</dcterms:created>
   <dc:creator>uzivatel</dc:creator>
   <cp:lastModifiedBy>Jozko Mrkvicka</cp:lastModifiedBy>
-  <dcterms:modified xsi:type="dcterms:W3CDTF">2025-02-24T15:31:42Z</dcterms:modified>
-  <cp:revision>15.54</cp:revision>
+  <dcterms:modified xsi:type="dcterms:W3CDTF">2025-03-02T07:23:42Z</dcterms:modified>
+  <cp:revision>15.55</cp:revision>
   <cp:version>R2023a</cp:version>
 </cp:coreProperties>
 
@@ -115,7 +115,7 @@ __MWOPC_PART_BEGIN__ /simulink/blockdiagram.xml
     <ConfigManagerSettings>
       <P Name="ModifiedByFormat">%&lt;Auto&gt;</P>
       <P Name="ModifiedDateFormat">%&lt;Auto&gt;</P>
-      <P Name="ModelVersionFormat">%&lt;AutoIncrement:15.54&gt;</P>
+      <P Name="ModelVersionFormat">%&lt;AutoIncrement:15.55&gt;</P>
     </ConfigManagerSettings>
     <EditorSettings>
       <P Name="LibraryLinkDisplay">user</P>
@@ -885,8 +885,8 @@ __MWOPC_PART_BEGIN__ /simulink/configSetInfo.xml
 __MWOPC_PART_BEGIN__ /simulink/modelDictionary.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <MF0 version="1.1" defaultPackage="slid" packageUris="http://schema.mathworks.com/mf0/slid/R2023a_20220628">
-  <System type="System" uuid="c3986bfd-7d3b-4698-b49f-e3538a72e038">
-    <Interface type="Interface" uuid="da6dd644-aaab-4f59-8a15-fc80b00fa2eb"/>
+  <System type="System" uuid="1dee9569-ff8e-40b1-ab3d-ac558dfb03b9">
+    <Interface type="Interface" uuid="d9731d13-5d16-477f-9c38-d6af07695ba9"/>
   </System>
 </MF0>
 __MWOPC_PART_BEGIN__ /simulink/plugins/SimscapeModelParametersPlugin.xml
@@ -3680,7 +3680,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_2503.xml
 <?xml version="1.0" encoding="utf-8"?>
 <System>
   <P Name="Location">[61, -8, 1921, 1081]</P>
-  <P Name="ZoomFactor">174</P>
+  <P Name="ZoomFactor">169</P>
   <Block BlockType="Inport" Name="SelY(1b)" SID="2537">
     <P Name="Position">[730, -467, 760, -453]</P>
     <P Name="ZOrder">33346</P>
@@ -3723,36 +3723,36 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_2503.xml
     <P Name="DisplayOption">bar</P>
     <P Name="InheritFromInputs">on</P>
   </Block>
-  <Block BlockType="BusSelector" Name="Bus&#xA;Selector2" SID="2509">
+  <Block BlockType="BusSelector" Name="Bus&#xA;Selector4" SID="2737">
     <PortCounts in="1" out="8"/>
     <P Name="Position">[820, -437, 830, -363]</P>
-    <P Name="ZOrder">33342</P>
+    <P Name="ZOrder">100000</P>
     <P Name="ShowName">off</P>
-    <P Name="OutputSignals">b7,b6,b5,b4,b3,b2,b1,b0</P>
+    <P Name="OutputSignals">b07,b06,b05,b04,b03,b02,b01,b00</P>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">&lt;b7&gt;</P>
+        <P Name="Name">&lt;b07&gt;</P>
       </Port>
       <Port Type="out" Index="2">
-        <P Name="Name">&lt;b6&gt;</P>
+        <P Name="Name">&lt;b06&gt;</P>
       </Port>
       <Port Type="out" Index="3">
-        <P Name="Name">&lt;b5&gt;</P>
+        <P Name="Name">&lt;b05&gt;</P>
       </Port>
       <Port Type="out" Index="4">
-        <P Name="Name">&lt;b4&gt;</P>
+        <P Name="Name">&lt;b04&gt;</P>
       </Port>
       <Port Type="out" Index="5">
-        <P Name="Name">&lt;b3&gt;</P>
+        <P Name="Name">&lt;b03&gt;</P>
       </Port>
       <Port Type="out" Index="6">
-        <P Name="Name">&lt;b2&gt;</P>
+        <P Name="Name">&lt;b02&gt;</P>
       </Port>
       <Port Type="out" Index="7">
-        <P Name="Name">&lt;b1&gt;</P>
+        <P Name="Name">&lt;b01&gt;</P>
       </Port>
       <Port Type="out" Index="8">
-        <P Name="Name">&lt;b0&gt;</P>
+        <P Name="Name">&lt;b00&gt;</P>
       </Port>
     </PortProperties>
   </Block>
@@ -3776,7 +3776,7 @@ Flip-Flop</P>
     </InstanceData>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">b5</P>
+        <P Name="Name">b05</P>
       </Port>
     </PortProperties>
   </Block>
@@ -3800,7 +3800,7 @@ Flip-Flop</P>
     </InstanceData>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">b4</P>
+        <P Name="Name">b04</P>
       </Port>
     </PortProperties>
   </Block>
@@ -3824,7 +3824,7 @@ Flip-Flop</P>
     </InstanceData>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">b3</P>
+        <P Name="Name">b03</P>
       </Port>
     </PortProperties>
   </Block>
@@ -3848,7 +3848,7 @@ Flip-Flop</P>
     </InstanceData>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">b2</P>
+        <P Name="Name">b02</P>
       </Port>
     </PortProperties>
   </Block>
@@ -3872,7 +3872,7 @@ Flip-Flop</P>
     </InstanceData>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">b1</P>
+        <P Name="Name">b01</P>
       </Port>
     </PortProperties>
   </Block>
@@ -3896,7 +3896,7 @@ Flip-Flop</P>
     </InstanceData>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">b0</P>
+        <P Name="Name">b00</P>
       </Port>
     </PortProperties>
   </Block>
@@ -3920,7 +3920,7 @@ Flip-Flop</P>
     </InstanceData>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">b7</P>
+        <P Name="Name">b07</P>
       </Port>
     </PortProperties>
   </Block>
@@ -3944,7 +3944,7 @@ Flip-Flop</P>
     </InstanceData>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">b6</P>
+        <P Name="Name">b06</P>
       </Port>
     </PortProperties>
   </Block>
@@ -4099,9 +4099,9 @@ Flip-Flop</P>
     <P Name="Dst">2518#in:3</P>
   </Line>
   <Line>
-    <P Name="ZOrder">2</P>
+    <P Name="ZOrder">141</P>
     <P Name="Src">2505#out:1</P>
-    <P Name="Dst">2509#in:1</P>
+    <P Name="Dst">2737#in:1</P>
   </Line>
   <Line>
     <P Name="ZOrder">3</P>
@@ -4109,7 +4109,7 @@ Flip-Flop</P>
     <P Name="Dst">2516#in:3</P>
   </Line>
   <Line>
-    <P Name="Name">b7</P>
+    <P Name="Name">b07</P>
     <P Name="FontSize">6</P>
     <P Name="ZOrder">4</P>
     <P Name="Labels">[-1, 0]</P>
@@ -4127,7 +4127,7 @@ Flip-Flop</P>
     <P Name="Dst">2517#in:3</P>
   </Line>
   <Line>
-    <P Name="Name">b6</P>
+    <P Name="Name">b06</P>
     <P Name="FontSize">6</P>
     <P Name="ZOrder">7</P>
     <P Name="Labels">[-1, 0]</P>
@@ -4141,11 +4141,11 @@ Flip-Flop</P>
     <P Name="Dst">2528#in:1</P>
   </Line>
   <Line>
-    <P Name="Name">&lt;b6&gt;</P>
+    <P Name="Name">&lt;b06&gt;</P>
     <P Name="FontSize">6</P>
-    <P Name="ZOrder">9</P>
+    <P Name="ZOrder">145</P>
     <P Name="Labels">[0, 0]</P>
-    <P Name="Src">2509#out:2</P>
+    <P Name="Src">2737#out:2</P>
     <P Name="Points">[85, 0; 0, 45]</P>
     <Branch>
       <P Name="ZOrder">10</P>
@@ -4225,7 +4225,7 @@ Flip-Flop</P>
     </Branch>
   </Line>
   <Line>
-    <P Name="Name">b5</P>
+    <P Name="Name">b05</P>
     <P Name="FontSize">6</P>
     <P Name="ZOrder">28</P>
     <P Name="Labels">[-1, 0]</P>
@@ -4239,11 +4239,11 @@ Flip-Flop</P>
     <P Name="Dst">2529#in:1</P>
   </Line>
   <Line>
-    <P Name="Name">&lt;b5&gt;</P>
+    <P Name="Name">&lt;b05&gt;</P>
     <P Name="FontSize">6</P>
-    <P Name="ZOrder">30</P>
+    <P Name="ZOrder">144</P>
     <P Name="Labels">[0, 0]</P>
-    <P Name="Src">2509#out:3</P>
+    <P Name="Src">2737#out:3</P>
     <P Name="Points">[75, 0; 0, 90]</P>
     <Branch>
       <P Name="ZOrder">31</P>
@@ -4261,7 +4261,7 @@ Flip-Flop</P>
     <P Name="Dst">2511#in:3</P>
   </Line>
   <Line>
-    <P Name="Name">b4</P>
+    <P Name="Name">b04</P>
     <P Name="FontSize">6</P>
     <P Name="ZOrder">34</P>
     <P Name="Labels">[-1, 0]</P>
@@ -4275,11 +4275,11 @@ Flip-Flop</P>
     <P Name="Dst">2530#in:1</P>
   </Line>
   <Line>
-    <P Name="Name">&lt;b4&gt;</P>
+    <P Name="Name">&lt;b04&gt;</P>
     <P Name="FontSize">6</P>
-    <P Name="ZOrder">36</P>
+    <P Name="ZOrder">147</P>
     <P Name="Labels">[0, 0]</P>
-    <P Name="Src">2509#out:4</P>
+    <P Name="Src">2737#out:4</P>
     <P Name="Points">[65, 0; 0, 135]</P>
     <Branch>
       <P Name="ZOrder">37</P>
@@ -4297,7 +4297,7 @@ Flip-Flop</P>
     <P Name="Dst">2512#in:3</P>
   </Line>
   <Line>
-    <P Name="Name">b3</P>
+    <P Name="Name">b03</P>
     <P Name="FontSize">6</P>
     <P Name="ZOrder">40</P>
     <P Name="Labels">[-1, 0]</P>
@@ -4311,11 +4311,11 @@ Flip-Flop</P>
     <P Name="Dst">2531#in:1</P>
   </Line>
   <Line>
-    <P Name="Name">&lt;b3&gt;</P>
+    <P Name="Name">&lt;b03&gt;</P>
     <P Name="FontSize">6</P>
-    <P Name="ZOrder">42</P>
+    <P Name="ZOrder">146</P>
     <P Name="Labels">[0, 0]</P>
-    <P Name="Src">2509#out:5</P>
+    <P Name="Src">2737#out:5</P>
     <P Name="Points">[55, 0; 0, 180]</P>
     <Branch>
       <P Name="ZOrder">43</P>
@@ -4333,7 +4333,7 @@ Flip-Flop</P>
     <P Name="Dst">2513#in:3</P>
   </Line>
   <Line>
-    <P Name="Name">b2</P>
+    <P Name="Name">b02</P>
     <P Name="FontSize">6</P>
     <P Name="ZOrder">46</P>
     <P Name="Labels">[-1, 0]</P>
@@ -4347,11 +4347,11 @@ Flip-Flop</P>
     <P Name="Dst">2532#in:1</P>
   </Line>
   <Line>
-    <P Name="Name">&lt;b2&gt;</P>
+    <P Name="Name">&lt;b02&gt;</P>
     <P Name="FontSize">6</P>
-    <P Name="ZOrder">48</P>
+    <P Name="ZOrder">148</P>
     <P Name="Labels">[0, 0]</P>
-    <P Name="Src">2509#out:6</P>
+    <P Name="Src">2737#out:6</P>
     <P Name="Points">[45, 0; 0, 225]</P>
     <Branch>
       <P Name="ZOrder">49</P>
@@ -4369,7 +4369,7 @@ Flip-Flop</P>
     <P Name="Dst">2514#in:3</P>
   </Line>
   <Line>
-    <P Name="Name">b1</P>
+    <P Name="Name">b01</P>
     <P Name="FontSize">6</P>
     <P Name="ZOrder">52</P>
     <P Name="Labels">[-1, 0]</P>
@@ -4383,11 +4383,11 @@ Flip-Flop</P>
     <P Name="Dst">2533#in:1</P>
   </Line>
   <Line>
-    <P Name="Name">&lt;b1&gt;</P>
+    <P Name="Name">&lt;b01&gt;</P>
     <P Name="FontSize">6</P>
-    <P Name="ZOrder">54</P>
+    <P Name="ZOrder">143</P>
     <P Name="Labels">[0, 0]</P>
-    <P Name="Src">2509#out:7</P>
+    <P Name="Src">2737#out:7</P>
     <P Name="Points">[35, 0; 0, 270]</P>
     <Branch>
       <P Name="ZOrder">55</P>
@@ -4405,7 +4405,7 @@ Flip-Flop</P>
     <P Name="Dst">2515#in:3</P>
   </Line>
   <Line>
-    <P Name="Name">b0</P>
+    <P Name="Name">b00</P>
     <P Name="FontSize">6</P>
     <P Name="ZOrder">58</P>
     <P Name="Labels">[-1, 0]</P>
@@ -4419,11 +4419,11 @@ Flip-Flop</P>
     <P Name="Dst">2534#in:1</P>
   </Line>
   <Line>
-    <P Name="Name">&lt;b0&gt;</P>
+    <P Name="Name">&lt;b00&gt;</P>
     <P Name="FontSize">6</P>
-    <P Name="ZOrder">60</P>
+    <P Name="ZOrder">140</P>
     <P Name="Labels">[0, 0]</P>
-    <P Name="Src">2509#out:8</P>
+    <P Name="Src">2737#out:8</P>
     <P Name="Points">[25, 0; 0, 315]</P>
     <Branch>
       <P Name="ZOrder">61</P>
@@ -4436,11 +4436,11 @@ Flip-Flop</P>
     </Branch>
   </Line>
   <Line>
-    <P Name="Name">&lt;b7&gt;</P>
+    <P Name="Name">&lt;b07&gt;</P>
     <P Name="FontSize">6</P>
-    <P Name="ZOrder">63</P>
+    <P Name="ZOrder">142</P>
     <P Name="Labels">[0, 0]</P>
-    <P Name="Src">2509#out:1</P>
+    <P Name="Src">2737#out:1</P>
     <P Name="Points">[95, 0]</P>
     <Branch>
       <P Name="ZOrder">64</P>
@@ -4485,7 +4485,7 @@ Flip-Flop</P>
     <P Name="BackgroundColor">[0.901961, 0.901961, 1.000000]</P>
     <P Name="DropShadow">on</P>
     <P Name="AnnotationType">area_annotation</P>
-    <P Name="ZOrder">14</P>
+    <P Name="ZOrder">18</P>
     <P Name="FontName">Arial</P>
     <P Name="FontSize">7</P>
   </Annotation>
@@ -8567,10 +8567,10 @@ Flip-Flop</P>
 __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
 <?xml version="1.0" encoding="utf-8"?>
 <System>
-  <P Name="Location">[29, -1, 1011, 751]</P>
+  <P Name="Location">[61, -8, 1921, 1081]</P>
   <P Name="Open">on</P>
   <P Name="ReportName">simulink-default.rpt</P>
-  <P Name="SIDHighWatermark">2736</P>
+  <P Name="SIDHighWatermark">2737</P>
   <Block BlockType="SubSystem" Name="1024x1B_RAM_Simulated" SID="2316">
     <PortCounts in="4" out="2"/>
     <P Name="Position">[665, 307, 780, 368]</P>
@@ -8692,7 +8692,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
   <Object PropName="BdWindowsInfo" ObjectID="1" ClassName="Simulink.BDWindowsInfo">
     <Object PropName="WindowsInfo" ObjectID="2" ClassName="Simulink.WindowInfo">
       <P Name="IsActive" Class="logical">1</P>
-      <P Name="Location" Class="double">[29.0, -1.0, 982.0, 752.0]</P>
+      <P Name="Location" Class="double">[61.0, -8.0, 1860.0, 1089.0]</P>
       <Object PropName="ModelBrowserInfo" ObjectID="3" ClassName="Simulink.ModelBrowserInfo">
         <P Name="Visible" Class="logical">0</P>
         <P Name="DockPosition" Class="char">Left</P>
@@ -8710,10 +8710,10 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="IsTabbed" Class="logical">1</P>
           <P Name="ViewObjType" Class="char">SimulinkTopLevel</P>
           <P Name="LoadSaveID" Class="char">0</P>
-          <P Name="Extents" Class="double">[942.0, 516.0]</P>
+          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
           <P Name="ZoomFactor" Class="double">1.0</P>
           <P Name="Offset" Class="double">[19.784608152704664, 153.04789449610485]</P>
-          <P Name="SceneRectInView" Class="double">[19.784608152704664, 153.04789449610485, 942.0, 516.0]</P>
+          <P Name="SceneRectInView" Class="double">[19.784608152704664, 153.04789449610485, 1820.0, 853.0]</P>
         </Object>
         <Object ObjectID="6">
           <P Name="IsActive" Class="logical">0</P>
@@ -8721,9 +8721,9 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
           <P Name="LoadSaveID" Class="char">2503</P>
           <P Name="Extents" Class="double">[1820.0, 853.0]</P>
-          <P Name="ZoomFactor" Class="double">1.7399999999999993</P>
-          <P Name="Offset" Class="double">[458.61260775862036, -590.60492461048284]</P>
-          <P Name="SceneRectInView" Class="double">[458.61260775862036, -590.60492461048284, 1045.9770114942532, 490.22988505747145]</P>
+          <P Name="ZoomFactor" Class="double">1.6940451745379874</P>
+          <P Name="Offset" Class="double">[440.40236742424236, -497.26424242424241]</P>
+          <P Name="SceneRectInView" Class="double">[440.40236742424236, -497.26424242424241, 1074.3515151515153, 503.52848484848494]</P>
         </Object>
         <Object ObjectID="7">
           <P Name="IsActive" Class="logical">0</P>
@@ -8958,18 +8958,6 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
       </Array>
       <Array PropName="DockComponentsInfo" Type="Simulink.DockComponentInfo" Dimension="1*2">
         <Object ObjectID="30">
-          <P Name="Type" Class="char">GLUE2:PropertyInspector</P>
-          <P Name="ID" Class="char">Property Inspector</P>
-          <P Name="Visible" Class="logical">0</P>
-          <P Name="CreateCallback" Class="char"/>
-          <P Name="UserData" Class="char"/>
-          <P Name="Floating" Class="logical">0</P>
-          <P Name="DockPosition" Class="char">Right</P>
-          <P Name="Width" Class="int32">640</P>
-          <P Name="Height" Class="int32">480</P>
-          <P Name="Minimized" Class="char">Unset</P>
-        </Object>
-        <Object ObjectID="31">
           <P Name="Type" Class="char">Simulink:Editor:ReferencedFiles</P>
           <P Name="ID" Class="char">Referenced Files</P>
           <P Name="Visible" Class="logical">0</P>
@@ -8982,8 +8970,20 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Height" Class="int32">480</P>
           <P Name="Minimized" Class="char">Unset</P>
         </Object>
+        <Object ObjectID="31">
+          <P Name="Type" Class="char">GLUE2:PropertyInspector</P>
+          <P Name="ID" Class="char">Property Inspector</P>
+          <P Name="Visible" Class="logical">0</P>
+          <P Name="CreateCallback" Class="char"/>
+          <P Name="UserData" Class="char"/>
+          <P Name="Floating" Class="logical">0</P>
+          <P Name="DockPosition" Class="char">Right</P>
+          <P Name="Width" Class="int32">640</P>
+          <P Name="Height" Class="int32">480</P>
+          <P Name="Minimized" Class="char">Unset</P>
+        </Object>
       </Array>
-      <P Name="WindowState" Class="char">AAAA/wAAAAD9AAAAAwAAAAAAAAE0AAADkvwCAAAABPsAAAAWAEQAbwBjAGsAVwBpAGQAZwBlAHQAMwEAAAAxAAAB+AAAAAAAAAAA+wAAABYARABvAGMAawBXAGkAZABnAGUAdAA0AAAAAAD/////AAAAAAAAAAD8AAAAeQAAA5IAAAAAAP////oAAAABAgAAAAL7AAAAUgBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0AcABvAG4AZQBuAHQALwBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0AcABvAG4AZQBuAHQAAAAAAP////8AAABjAP////sAAAB+AEwAaQBiAHIAYQByAHkAQgByAG8AdwBzAGUAcgAyACAATABpAGIAcgBhAHIAeQBCAHIAbwB3AHMAZQByAFMAdAB1AGQAaQBvAEMAbwBtAHAAbwBuAGUAbgB0AC8ATQBlAG0AbwByAHkAXwBCAGwAbwBjAGsAcwBfAEwAaQBiAAAAAAD/////AAAAAAAAAAD7AAAAYABTAGkAbQB1AGwAaQBuAGsAOgBFAGQAaQB0AG8AcgA6AFIAZQBmAGUAcgBlAG4AYwBlAGQARgBpAGwAZQBzAC8AUgBlAGYAZQByAGUAbgBjAGUAZAAgAEYAaQBsAGUAcwAAAAAA/////wAAAIwA////AAAAAQAAAAAAAAAA/AIAAAAB+wAAAFQARwBMAFUARQAyADoAUAByAG8AcABlAHIAdAB5AEkAbgBzAHAAZQBjAHQAbwByAC8AUAByAG8AcABlAHIAdAB5ACAASQBuAHMAcABlAGMAdABvAHIAAAAAAP////8AAAGsAP///wAAAAMAAAAAAAAAAPwBAAAAAfv/////AAAAAAD/////AAABWQD///8AAAPUAAACQQAAAAEAAAACAAAAAQAAAAL8AAAAAA==</P>
+      <P Name="WindowState" Class="char">AAAA/wAAAAD9AAAAAwAAAAAAAAE0AAADkvwCAAAABPsAAAAWAEQAbwBjAGsAVwBpAGQAZwBlAHQAMwEAAAAxAAAB+AAAAAAAAAAA+wAAABYARABvAGMAawBXAGkAZABnAGUAdAA0AAAAAAD/////AAAAAAAAAAD8AAAAeQAAA5IAAAAAAP////oAAAABAgAAAAL7AAAAUgBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0AcABvAG4AZQBuAHQALwBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0AcABvAG4AZQBuAHQAAAAAAP////8AAABjAP////sAAAB+AEwAaQBiAHIAYQByAHkAQgByAG8AdwBzAGUAcgAyACAATABpAGIAcgBhAHIAeQBCAHIAbwB3AHMAZQByAFMAdAB1AGQAaQBvAEMAbwBtAHAAbwBuAGUAbgB0AC8ATQBlAG0AbwByAHkAXwBCAGwAbwBjAGsAcwBfAEwAaQBiAAAAAAD/////AAAAAAAAAAD7AAAAYABTAGkAbQB1AGwAaQBuAGsAOgBFAGQAaQB0AG8AcgA6AFIAZQBmAGUAcgBlAG4AYwBlAGQARgBpAGwAZQBzAC8AUgBlAGYAZQByAGUAbgBjAGUAZAAgAEYAaQBsAGUAcwAAAAAA/////wAAAIwA////AAAAAQAAAAAAAAAA/AIAAAAB+wAAAFQARwBMAFUARQAyADoAUAByAG8AcABlAHIAdAB5AEkAbgBzAHAAZQBjAHQAbwByAC8AUAByAG8AcABlAHIAdAB5ACAASQBuAHMAcABlAGMAdABvAHIAAAAAAP////8AAAGsAP///wAAAAMAAAAAAAAAAPwBAAAAAfv/////AAAAAAD/////AAABWQD///8AAAdCAAADkgAAAAEAAAACAAAAAQAAAAL8AAAAAA==</P>
       <Array PropName="PersistedApps" Type="Cell" Dimension="0*1"/>
       <P Name="WindowUuid" Class="char">a1266207-2691-4eb1-a53e-87266f6d32a3</P>
     </Object>

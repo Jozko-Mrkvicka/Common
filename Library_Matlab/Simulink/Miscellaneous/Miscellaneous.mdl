@@ -45,8 +45,8 @@ __MWOPC_PART_BEGIN__ /metadata/coreProperties.xml
   <dcterms:created xsi:type="dcterms:W3CDTF">2017-04-08T07:33:08Z</dcterms:created>
   <dc:creator>N</dc:creator>
   <cp:lastModifiedBy>Jozko Mrkvicka</cp:lastModifiedBy>
-  <dcterms:modified xsi:type="dcterms:W3CDTF">2025-03-01T06:59:43Z</dcterms:modified>
-  <cp:revision>15.118</cp:revision>
+  <dcterms:modified xsi:type="dcterms:W3CDTF">2025-03-02T19:13:03Z</dcterms:modified>
+  <cp:revision>15.121</cp:revision>
   <cp:version>R2023a</cp:version>
 </cp:coreProperties>
 
@@ -116,7 +116,7 @@ __MWOPC_PART_BEGIN__ /simulink/blockdiagram.xml
     <ConfigManagerSettings>
       <P Name="ModifiedByFormat">%&lt;Auto&gt;</P>
       <P Name="ModifiedDateFormat">%&lt;Auto&gt;</P>
-      <P Name="ModelVersionFormat">%&lt;AutoIncrement:15.118&gt;</P>
+      <P Name="ModelVersionFormat">%&lt;AutoIncrement:15.121&gt;</P>
     </ConfigManagerSettings>
     <EditorSettings>
       <P Name="LibraryLinkDisplay">user</P>
@@ -895,8 +895,8 @@ __MWOPC_PART_BEGIN__ /simulink/configSetInfo.xml
 __MWOPC_PART_BEGIN__ /simulink/modelDictionary.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <MF0 version="1.1" defaultPackage="slid" packageUris="http://schema.mathworks.com/mf0/slid/R2023a_20220628">
-  <System type="System" uuid="74d7d394-8c71-4037-87b2-66a65a961c86">
-    <Interface type="Interface" uuid="b2d3d2bf-c65b-465b-93c1-c19cfdc99d3b"/>
+  <System type="System" uuid="2b6a9c59-504f-4ddf-98d5-0c7f816e2d39">
+    <Interface type="Interface" uuid="77537ed7-dcca-43ce-b334-5af660b70adf"/>
   </System>
 </MF0>
 __MWOPC_PART_BEGIN__ /simulink/plugins/SimscapeModelParametersPlugin.xml
@@ -922,9 +922,7 @@ __MWOPC_PART_BEGIN__ /simulink/stateflow/chart_40.xml
   <P Name="viewLimits">[0 156.75 0 153.75]</P>
   <P Name="screen">[1 1 3600 1200 1.180555555555556]</P>
   <P Name="viewObj">40</P>
-  <P Name="visible">1</P>
   <P Name="toolbarMode">LIBRARY_TOOLBAR</P>
-  <subviewS/>
   <P Name="ssIdHighWaterMark">23</P>
   <P Name="decomposition">CLUSTER_CHART</P>
   <P Name="type">EML_CHART</P>
@@ -1501,9 +1499,7 @@ __MWOPC_PART_BEGIN__ /simulink/stateflow/chart_70.xml
   <P Name="viewLimits">[0 156.75 0 153.75]</P>
   <P Name="screen">[1 1 3600 1200 1.180555555555556]</P>
   <P Name="viewObj">70</P>
-  <P Name="visible">1</P>
   <P Name="toolbarMode">LIBRARY_TOOLBAR</P>
-  <subviewS/>
   <P Name="ssIdHighWaterMark">22</P>
   <P Name="decomposition">CLUSTER_CHART</P>
   <P Name="type">EML_CHART</P>
@@ -12106,7 +12102,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_15147.xml
   </Block>
   <Block BlockType="Logic" Name="Lo`gical&#xA;Operator4" SID="15153">
     <PortCounts in="1" out="1"/>
-    <P Name="Position">[155, 83, 170, 97]</P>
+    <P Name="Position">[153, 83, 168, 97]</P>
     <P Name="ZOrder">33311</P>
     <P Name="ForegroundColor">blue</P>
     <P Name="ShowName">off</P>
@@ -12165,7 +12161,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_15147.xml
   </Block>
   <Block BlockType="Logic" Name="Logical&#xA;Operator22" SID="15158">
     <PortCounts in="1" out="1"/>
-    <P Name="Position">[155, 123, 170, 137]</P>
+    <P Name="Position">[153, 123, 168, 137]</P>
     <P Name="ZOrder">33313</P>
     <P Name="ForegroundColor">blue</P>
     <P Name="ShowName">off</P>
@@ -12176,7 +12172,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_15147.xml
   </Block>
   <Block BlockType="Logic" Name="Logical&#xA;Operator23" SID="15159">
     <PortCounts in="1" out="1"/>
-    <P Name="Position">[155, 143, 170, 157]</P>
+    <P Name="Position">[153, 143, 168, 157]</P>
     <P Name="ZOrder">33314</P>
     <P Name="ForegroundColor">blue</P>
     <P Name="ShowName">off</P>
@@ -12199,7 +12195,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_15147.xml
   </Block>
   <Block BlockType="Logic" Name="Logical&#xA;Operator5" SID="15161">
     <PortCounts in="1" out="1"/>
-    <P Name="Position">[155, 103, 170, 117]</P>
+    <P Name="Position">[153, 103, 168, 117]</P>
     <P Name="ZOrder">33312</P>
     <P Name="ForegroundColor">blue</P>
     <P Name="ShowName">off</P>
@@ -12439,7 +12435,6 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_15165.xml
   <Line>
     <P Name="ZOrder">10</P>
     <P Name="Src">15168#out:1</P>
-    <P Name="Points">[2, 0]</P>
     <P Name="Dst">15174#in:1</P>
   </Line>
   <Annotation SID="15175">
@@ -13791,7 +13786,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_15224.xml
     <P Name="BackgroundColor">[0.901961, 0.901961, 1.000000]</P>
     <P Name="DropShadow">on</P>
     <P Name="AnnotationType">area_annotation</P>
-    <P Name="ZOrder">31</P>
+    <P Name="ZOrder">32</P>
     <P Name="FontSize">7</P>
   </Annotation>
 </System>
@@ -14421,7 +14416,7 @@ Converter</P>
 __MWOPC_PART_BEGIN__ /simulink/systems/system_6485.xml
 <?xml version="1.0" encoding="utf-8"?>
 <System>
-  <P Name="Location">[64, 0, 1925, 919]</P>
+  <P Name="Location">[61, -8, 1921, 1081]</P>
   <P Name="ZoomFactor">133</P>
   <Block BlockType="Inport" Name="In(1B)" SID="6492">
     <P Name="Position">[85, 283, 115, 297]</P>
@@ -14429,7 +14424,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6485.xml
   </Block>
   <Block BlockType="Reference" Name="Bit to Integer&#xA;Converter3" SID="6493">
     <PortCounts in="1" out="1"/>
-    <P Name="Position">[265, 268, 345, 312]</P>
+    <P Name="Position">[240, 268, 320, 312]</P>
     <P Name="ZOrder">1865</P>
     <P Name="ShowName">off</P>
     <P Name="LibrarySourceBlock">commutil2/Bit to Integer
@@ -14483,14 +14478,14 @@ Converter</P>
   </Block>
   <Block BlockType="Mux" Name="Mux" SID="6495">
     <PortCounts in="8" out="1"/>
-    <P Name="Position">[220, 210, 230, 370]</P>
+    <P Name="Position">[195, 210, 205, 370]</P>
     <P Name="ZOrder">1864</P>
     <P Name="ShowName">off</P>
     <P Name="Inputs">8</P>
     <P Name="DisplayOption">bar</P>
   </Block>
   <Block BlockType="Outport" Name="Out(1B)" SID="6496">
-    <P Name="Position">[375, 283, 405, 297]</P>
+    <P Name="Position">[350, 283, 380, 297]</P>
     <P Name="ZOrder">1862</P>
   </Block>
   <Line>
@@ -14569,7 +14564,7 @@ Converter</P>
 __MWOPC_PART_BEGIN__ /simulink/systems/system_6486.xml
 <?xml version="1.0" encoding="utf-8"?>
 <System>
-  <P Name="Location">[62, 0, 991, 1080]</P>
+  <P Name="Location">[61, -8, 1921, 1081]</P>
   <P Name="PaperType">A4</P>
   <P Name="PaperUnits">centimeters</P>
   <P Name="TiledPaperMargins">[1.270000, 1.270000, 1.270000, 1.270000]</P>
@@ -14580,7 +14575,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6486.xml
   </Block>
   <Block BlockType="BusCreator" Name="Bus&#xA;Creator" SID="6488">
     <PortCounts in="8" out="1"/>
-    <P Name="Position">[215, 24, 225, 186]</P>
+    <P Name="Position">[220, 24, 230, 186]</P>
     <P Name="ZOrder">1860</P>
     <P Name="ShowName">off</P>
     <P Name="Inputs">8</P>
@@ -14595,28 +14590,28 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6486.xml
     <P Name="Outputs">8</P>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">b7</P>
+        <P Name="Name">b07</P>
       </Port>
       <Port Type="out" Index="2">
-        <P Name="Name">b6</P>
+        <P Name="Name">b06</P>
       </Port>
       <Port Type="out" Index="3">
-        <P Name="Name">b5</P>
+        <P Name="Name">b05</P>
       </Port>
       <Port Type="out" Index="4">
-        <P Name="Name">b4</P>
+        <P Name="Name">b04</P>
       </Port>
       <Port Type="out" Index="5">
-        <P Name="Name">b3</P>
+        <P Name="Name">b03</P>
       </Port>
       <Port Type="out" Index="6">
-        <P Name="Name">b2</P>
+        <P Name="Name">b02</P>
       </Port>
       <Port Type="out" Index="7">
-        <P Name="Name">b1</P>
+        <P Name="Name">b01</P>
       </Port>
       <Port Type="out" Index="8">
-        <P Name="Name">b0</P>
+        <P Name="Name">b00</P>
       </Port>
     </PortProperties>
   </Block>
@@ -14641,7 +14636,7 @@ Converter</P>
     </InstanceData>
   </Block>
   <Block BlockType="Outport" Name="Out(1B)" SID="6491">
-    <P Name="Position">[250, 98, 280, 112]</P>
+    <P Name="Position">[255, 98, 285, 112]</P>
     <P Name="ZOrder">1862</P>
   </Block>
   <Line>
@@ -14660,56 +14655,64 @@ Converter</P>
     <P Name="Dst">6489#in:1</P>
   </Line>
   <Line>
-    <P Name="Name">b7</P>
+    <P Name="Name">b07</P>
+    <P Name="FontSize">6</P>
     <P Name="ZOrder">20</P>
     <P Name="Labels">[1, 1]</P>
     <P Name="Src">6489#out:1</P>
     <P Name="Dst">6488#in:1</P>
   </Line>
   <Line>
-    <P Name="Name">b6</P>
+    <P Name="Name">b06</P>
+    <P Name="FontSize">6</P>
     <P Name="ZOrder">21</P>
     <P Name="Labels">[1, 1]</P>
     <P Name="Src">6489#out:2</P>
     <P Name="Dst">6488#in:2</P>
   </Line>
   <Line>
-    <P Name="Name">b5</P>
+    <P Name="Name">b05</P>
+    <P Name="FontSize">6</P>
     <P Name="ZOrder">22</P>
     <P Name="Labels">[1, 1]</P>
     <P Name="Src">6489#out:3</P>
     <P Name="Dst">6488#in:3</P>
   </Line>
   <Line>
-    <P Name="Name">b4</P>
+    <P Name="Name">b04</P>
+    <P Name="FontSize">6</P>
     <P Name="ZOrder">23</P>
     <P Name="Labels">[1, 1]</P>
     <P Name="Src">6489#out:4</P>
     <P Name="Dst">6488#in:4</P>
   </Line>
   <Line>
-    <P Name="Name">b3</P>
+    <P Name="Name">b03</P>
+    <P Name="FontSize">6</P>
     <P Name="ZOrder">24</P>
     <P Name="Labels">[1, 1]</P>
     <P Name="Src">6489#out:5</P>
     <P Name="Dst">6488#in:5</P>
   </Line>
   <Line>
-    <P Name="Name">b2</P>
+    <P Name="Name">b02</P>
+    <P Name="FontSize">6</P>
     <P Name="ZOrder">25</P>
     <P Name="Labels">[1, 1]</P>
     <P Name="Src">6489#out:6</P>
     <P Name="Dst">6488#in:6</P>
   </Line>
   <Line>
-    <P Name="Name">b1</P>
+    <P Name="Name">b01</P>
+    <P Name="FontSize">6</P>
     <P Name="ZOrder">26</P>
     <P Name="Labels">[1, 1]</P>
     <P Name="Src">6489#out:7</P>
     <P Name="Dst">6488#in:7</P>
   </Line>
   <Line>
-    <P Name="Name">b0</P>
+    <P Name="Name">b00</P>
+    <P Name="FontSize">6</P>
     <P Name="ZOrder">27</P>
     <P Name="Labels">[1, 1]</P>
     <P Name="Src">6489#out:8</P>
@@ -15280,7 +15283,7 @@ p, li { white-space: pre-wrap; }
 __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
 <?xml version="1.0" encoding="utf-8"?>
 <System>
-  <P Name="Location">[62, 0, 991, 1080]</P>
+  <P Name="Location">[61, -8, 1921, 1081]</P>
   <P Name="Open">on</P>
   <P Name="ZoomFactor">63</P>
   <P Name="ReportName">simulink-default.rpt</P>
@@ -16208,8 +16211,6 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
     <PortCounts in="1" out="1"/>
     <P Name="Position">[1565, -98, 1580, -82]</P>
     <P Name="ZOrder">100000</P>
-    <P Name="ForegroundColor">blue</P>
-    <P Name="BackgroundColor">cyan</P>
     <P Name="HideAutomaticName">off</P>
     <P Name="LibraryVersion">*15.106</P>
     <Mask>
@@ -16251,7 +16252,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
     <P Name="Position">[1565, -143, 1580, -127]</P>
     <P Name="ZOrder">6611</P>
     <Mask>
-      <Display>image(&apos;bus_to_uint(byte).svg&apos;); % Use &quot;Edit Image&quot; on toolstrip to change.</Display>
+      <Display>image(&apos;bus_to_uint_byte.svg&apos;); % Use &quot;Edit Image&quot; on toolstrip to change.</Display>
     </Mask>
     <System Ref="system_6486"/>
   </Block>
@@ -16474,7 +16475,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
   <Object PropName="BdWindowsInfo" ObjectID="1" ClassName="Simulink.BDWindowsInfo">
     <Object PropName="WindowsInfo" ObjectID="2" ClassName="Simulink.WindowInfo">
       <P Name="IsActive" Class="logical">1</P>
-      <P Name="Location" Class="double">[62.0, 0.0, 929.0, 1080.0]</P>
+      <P Name="Location" Class="double">[61.0, -8.0, 1860.0, 1089.0]</P>
       <Object PropName="ModelBrowserInfo" ObjectID="3" ClassName="Simulink.ModelBrowserInfo">
         <P Name="Visible" Class="logical">0</P>
         <P Name="DockPosition" Class="char">Left</P>
@@ -16486,118 +16487,38 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
       <Object PropName="ExplorerBarInfo" ObjectID="4" ClassName="Simulink.ExplorerBarInfo">
         <P Name="Visible" Class="logical">1</P>
       </Object>
-      <Array PropName="EditorsInfo" Type="Simulink.EditorInfo" Dimension="1*39">
+      <Array PropName="EditorsInfo" Type="Simulink.EditorInfo" Dimension="1*40">
         <Object ObjectID="5">
           <P Name="IsActive" Class="logical">1</P>
           <P Name="IsTabbed" Class="logical">1</P>
           <P Name="ViewObjType" Class="char">SimulinkTopLevel</P>
           <P Name="LoadSaveID" Class="char">0</P>
-          <P Name="Extents" Class="double">[889.0, 844.0]</P>
-          <P Name="ZoomFactor" Class="double">0.62624712202609367</P>
-          <P Name="Offset" Class="double">[676.28856511322408, -165.35539215686265]</P>
-          <P Name="SceneRectInView" Class="double">[676.28856511322408, -165.35539215686265, 1419.5674019607843, 1347.7107843137253]</P>
+          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
+          <P Name="ZoomFactor" Class="double">0.63315425940138148</P>
+          <P Name="Offset" Class="double">[-51.145302169323713, -165.11151515151505]</P>
+          <P Name="SceneRectInView" Class="double">[-51.145302169323713, -165.11151515151505, 2874.4969696969692, 1347.22303030303]</P>
         </Object>
         <Object ObjectID="6">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
-          <P Name="LoadSaveID" Class="char">15165</P>
-          <P Name="Extents" Class="double">[889.0, 844.0]</P>
-          <P Name="ZoomFactor" Class="double">1.75</P>
-          <P Name="Offset" Class="double">[-7.4420001957120032, -87.622164003361007]</P>
-          <P Name="SceneRectInView" Class="double">[-7.4420001957120032, -87.622164003361007, 508.0, 482.28571428571428]</P>
+          <P Name="LoadSaveID" Class="char">6485</P>
+          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
+          <P Name="ZoomFactor" Class="double">1.33</P>
+          <P Name="Offset" Class="double">[-437.47615131578948, -28.050751879699249]</P>
+          <P Name="SceneRectInView" Class="double">[-437.47615131578948, -28.050751879699249, 1368.421052631579, 641.35338345864659]</P>
         </Object>
         <Object ObjectID="7">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
-          <P Name="LoadSaveID" Class="char">15147</P>
-          <P Name="Extents" Class="double">[889.0, 844.0]</P>
-          <P Name="ZoomFactor" Class="double">2.0692452121667291</P>
-          <P Name="Offset" Class="double">[49.077997967479661, -41.439096980255528]</P>
-          <P Name="SceneRectInView" Class="double">[49.077997967479661, -41.439096980255528, 429.62525406504068, 407.87819396051106]</P>
-        </Object>
-        <Object ObjectID="8">
-          <P Name="IsActive" Class="logical">0</P>
-          <P Name="IsTabbed" Class="logical">0</P>
-          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
-          <P Name="LoadSaveID" Class="char">15177</P>
-          <P Name="Extents" Class="double">[889.0, 844.0]</P>
-          <P Name="ZoomFactor" Class="double">1.0</P>
-          <P Name="Offset" Class="double">[-218.137902519468, -54.719513876122676]</P>
-          <P Name="SceneRectInView" Class="double">[-218.137902519468, -54.719513876122676, 889.0, 844.0]</P>
-        </Object>
-        <Object ObjectID="9">
-          <P Name="IsActive" Class="logical">0</P>
-          <P Name="IsTabbed" Class="logical">0</P>
-          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
-          <P Name="LoadSaveID" Class="char">15270</P>
-          <P Name="Extents" Class="double">[889.0, 844.0]</P>
-          <P Name="ZoomFactor" Class="double">2.0692452121667291</P>
-          <P Name="Offset" Class="double">[49.319631968641062, -41.439096980255528]</P>
-          <P Name="SceneRectInView" Class="double">[49.319631968641062, -41.439096980255528, 429.62525406504068, 407.87819396051106]</P>
-        </Object>
-        <Object ObjectID="10">
-          <P Name="IsActive" Class="logical">0</P>
-          <P Name="IsTabbed" Class="logical">0</P>
-          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
-          <P Name="LoadSaveID" Class="char">15094</P>
+          <P Name="LoadSaveID" Class="char">6486</P>
           <P Name="Extents" Class="double">[1820.0, 853.0]</P>
           <P Name="ZoomFactor" Class="double">2.0</P>
-          <P Name="Offset" Class="double">[-110.5078125, -58.75]</P>
-          <P Name="SceneRectInView" Class="double">[-110.5078125, -58.75, 910.0, 426.5]</P>
+          <P Name="Offset" Class="double">[-264.057692912314, -89.231461851707977]</P>
+          <P Name="SceneRectInView" Class="double">[-264.057692912314, -89.231461851707977, 910.0, 426.5]</P>
         </Object>
-        <Object ObjectID="11">
-          <P Name="IsActive" Class="logical">0</P>
-          <P Name="IsTabbed" Class="logical">0</P>
-          <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
-          <P Name="LoadSaveID" Class="char">15097</P>
-          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
-          <P Name="ZoomFactor" Class="double">1.0</P>
-          <P Name="Offset" Class="double">[0.0, 0.0]</P>
-          <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
-        </Object>
-        <Object ObjectID="12">
-          <P Name="IsActive" Class="logical">0</P>
-          <P Name="IsTabbed" Class="logical">0</P>
-          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
-          <P Name="LoadSaveID" Class="char">15249</P>
-          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
-          <P Name="ZoomFactor" Class="double">1.26</P>
-          <P Name="Offset" Class="double">[-472.22222222222217, -222.59523809523807]</P>
-          <P Name="SceneRectInView" Class="double">[-472.22222222222217, -222.59523809523807, 1444.4444444444443, 676.984126984127]</P>
-        </Object>
-        <Object ObjectID="13">
-          <P Name="IsActive" Class="logical">0</P>
-          <P Name="IsTabbed" Class="logical">0</P>
-          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
-          <P Name="LoadSaveID" Class="char">15070</P>
-          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
-          <P Name="ZoomFactor" Class="double">1.5</P>
-          <P Name="Offset" Class="double">[679.6076624735573, -1996.9344129182537]</P>
-          <P Name="SceneRectInView" Class="double">[679.6076624735573, -1996.9344129182537, 1213.3333333333333, 568.66666666666663]</P>
-        </Object>
-        <Object ObjectID="14">
-          <P Name="IsActive" Class="logical">0</P>
-          <P Name="IsTabbed" Class="logical">0</P>
-          <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
-          <P Name="LoadSaveID" Class="char">15144</P>
-          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
-          <P Name="ZoomFactor" Class="double">1.0</P>
-          <P Name="Offset" Class="double">[0.0, 0.0]</P>
-          <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
-        </Object>
-        <Object ObjectID="15">
-          <P Name="IsActive" Class="logical">0</P>
-          <P Name="IsTabbed" Class="logical">0</P>
-          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
-          <P Name="LoadSaveID" Class="char">15210</P>
-          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
-          <P Name="ZoomFactor" Class="double">1.26</P>
-          <P Name="Offset" Class="double">[-472.22222222222217, -207.59523809523807]</P>
-          <P Name="SceneRectInView" Class="double">[-472.22222222222217, -207.59523809523807, 1444.4444444444443, 676.984126984127]</P>
-        </Object>
-        <Object ObjectID="16">
+        <Object ObjectID="8">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16607,11 +16528,91 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[845.12826704545455, -1766.6727272727271]</P>
           <P Name="SceneRectInView" Class="double">[845.12826704545455, -1766.6727272727271, 728.0, 341.2]</P>
         </Object>
+        <Object ObjectID="9">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
+          <P Name="LoadSaveID" Class="char">15165</P>
+          <P Name="Extents" Class="double">[889.0, 844.0]</P>
+          <P Name="ZoomFactor" Class="double">1.75</P>
+          <P Name="Offset" Class="double">[-7.4420001957120032, -87.622164003361007]</P>
+          <P Name="SceneRectInView" Class="double">[-7.4420001957120032, -87.622164003361007, 508.0, 482.28571428571428]</P>
+        </Object>
+        <Object ObjectID="10">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
+          <P Name="LoadSaveID" Class="char">15147</P>
+          <P Name="Extents" Class="double">[889.0, 844.0]</P>
+          <P Name="ZoomFactor" Class="double">2.0692452121667291</P>
+          <P Name="Offset" Class="double">[49.077997967479661, -41.439096980255528]</P>
+          <P Name="SceneRectInView" Class="double">[49.077997967479661, -41.439096980255528, 429.62525406504068, 407.87819396051106]</P>
+        </Object>
+        <Object ObjectID="11">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
+          <P Name="LoadSaveID" Class="char">15177</P>
+          <P Name="Extents" Class="double">[889.0, 844.0]</P>
+          <P Name="ZoomFactor" Class="double">1.0</P>
+          <P Name="Offset" Class="double">[-218.137902519468, -54.719513876122676]</P>
+          <P Name="SceneRectInView" Class="double">[-218.137902519468, -54.719513876122676, 889.0, 844.0]</P>
+        </Object>
+        <Object ObjectID="12">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
+          <P Name="LoadSaveID" Class="char">15270</P>
+          <P Name="Extents" Class="double">[889.0, 844.0]</P>
+          <P Name="ZoomFactor" Class="double">2.0692452121667291</P>
+          <P Name="Offset" Class="double">[49.319631968641062, -41.439096980255528]</P>
+          <P Name="SceneRectInView" Class="double">[49.319631968641062, -41.439096980255528, 429.62525406504068, 407.87819396051106]</P>
+        </Object>
+        <Object ObjectID="13">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
+          <P Name="LoadSaveID" Class="char">15094</P>
+          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
+          <P Name="ZoomFactor" Class="double">2.0</P>
+          <P Name="Offset" Class="double">[-110.5078125, -58.75]</P>
+          <P Name="SceneRectInView" Class="double">[-110.5078125, -58.75, 910.0, 426.5]</P>
+        </Object>
+        <Object ObjectID="14">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
+          <P Name="LoadSaveID" Class="char">15097</P>
+          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
+          <P Name="ZoomFactor" Class="double">1.0</P>
+          <P Name="Offset" Class="double">[0.0, 0.0]</P>
+          <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
+        </Object>
+        <Object ObjectID="15">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
+          <P Name="LoadSaveID" Class="char">15249</P>
+          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
+          <P Name="ZoomFactor" Class="double">1.26</P>
+          <P Name="Offset" Class="double">[-472.22222222222217, -222.59523809523807]</P>
+          <P Name="SceneRectInView" Class="double">[-472.22222222222217, -222.59523809523807, 1444.4444444444443, 676.984126984127]</P>
+        </Object>
+        <Object ObjectID="16">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
+          <P Name="LoadSaveID" Class="char">15070</P>
+          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
+          <P Name="ZoomFactor" Class="double">1.5</P>
+          <P Name="Offset" Class="double">[679.6076624735573, -1996.9344129182537]</P>
+          <P Name="SceneRectInView" Class="double">[679.6076624735573, -1996.9344129182537, 1213.3333333333333, 568.66666666666663]</P>
+        </Object>
         <Object ObjectID="17">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
-          <P Name="LoadSaveID" Class="char">15142</P>
+          <P Name="LoadSaveID" Class="char">15144</P>
           <P Name="Extents" Class="double">[1820.0, 853.0]</P>
           <P Name="ZoomFactor" Class="double">1.0</P>
           <P Name="Offset" Class="double">[0.0, 0.0]</P>
@@ -16621,13 +16622,33 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
+          <P Name="LoadSaveID" Class="char">15210</P>
+          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
+          <P Name="ZoomFactor" Class="double">1.26</P>
+          <P Name="Offset" Class="double">[-472.22222222222217, -207.59523809523807]</P>
+          <P Name="SceneRectInView" Class="double">[-472.22222222222217, -207.59523809523807, 1444.4444444444443, 676.984126984127]</P>
+        </Object>
+        <Object ObjectID="19">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
+          <P Name="LoadSaveID" Class="char">15142</P>
+          <P Name="Extents" Class="double">[1820.0, 853.0]</P>
+          <P Name="ZoomFactor" Class="double">1.0</P>
+          <P Name="Offset" Class="double">[0.0, 0.0]</P>
+          <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
+        </Object>
+        <Object ObjectID="20">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
           <P Name="LoadSaveID" Class="char">15103</P>
           <P Name="Extents" Class="double">[1820.0, 853.0]</P>
           <P Name="ZoomFactor" Class="double">1.5</P>
           <P Name="Offset" Class="double">[669.71097669420749, -1941.989873286333]</P>
           <P Name="SceneRectInView" Class="double">[669.71097669420749, -1941.989873286333, 1213.3333333333333, 568.66666666666663]</P>
         </Object>
-        <Object ObjectID="19">
+        <Object ObjectID="21">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16637,7 +16658,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-660.0, -357.5]</P>
           <P Name="SceneRectInView" Class="double">[-660.0, -357.5, 1820.0, 853.0]</P>
         </Object>
-        <Object ObjectID="20">
+        <Object ObjectID="22">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16647,7 +16668,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-660.0, -357.5]</P>
           <P Name="SceneRectInView" Class="double">[-660.0, -357.5, 1820.0, 853.0]</P>
         </Object>
-        <Object ObjectID="21">
+        <Object ObjectID="23">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
@@ -16657,7 +16678,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[0.0, 0.0]</P>
           <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
         </Object>
-        <Object ObjectID="22">
+        <Object ObjectID="24">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16667,7 +16688,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-479.32539682539675, -192.59523809523807]</P>
           <P Name="SceneRectInView" Class="double">[-479.32539682539675, -192.59523809523807, 1444.4444444444443, 676.984126984127]</P>
         </Object>
-        <Object ObjectID="23">
+        <Object ObjectID="25">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16677,7 +16698,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-472.22222222222217, -192.59523809523807]</P>
           <P Name="SceneRectInView" Class="double">[-472.22222222222217, -192.59523809523807, 1444.4444444444443, 676.984126984127]</P>
         </Object>
-        <Object ObjectID="24">
+        <Object ObjectID="26">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16687,7 +16708,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-1596.6805173117546, -500.48961201618397]</P>
           <P Name="SceneRectInView" Class="double">[-1596.6805173117546, -500.48961201618397, 4550.0, 2132.5]</P>
         </Object>
-        <Object ObjectID="25">
+        <Object ObjectID="27">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16697,7 +16718,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-885.19999999999959, 22.864943977244138]</P>
           <P Name="SceneRectInView" Class="double">[-885.19999999999959, 22.864943977244138, 2275.0, 1066.25]</P>
         </Object>
-        <Object ObjectID="26">
+        <Object ObjectID="28">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16707,7 +16728,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-430.96887456037524, 35.249999999999943]</P>
           <P Name="SceneRectInView" Class="double">[-430.96887456037524, 35.249999999999943, 1440.6377491207504, 675.2]</P>
         </Object>
-        <Object ObjectID="27">
+        <Object ObjectID="29">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16717,7 +16738,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-884.67271228894549, -17.11819294387351]</P>
           <P Name="SceneRectInView" Class="double">[-884.67271228894549, -17.11819294387351, 2250.9964830011722, 1055.0]</P>
         </Object>
-        <Object ObjectID="28">
+        <Object ObjectID="30">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16727,7 +16748,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-367.8407288003126, 12.833333333333314]</P>
           <P Name="SceneRectInView" Class="double">[-367.8407288003126, 12.833333333333314, 1200.5314576006251, 562.66666666666663]</P>
         </Object>
-        <Object ObjectID="29">
+        <Object ObjectID="31">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16737,7 +16758,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-469.91887456037523, -132.10000000000002]</P>
           <P Name="SceneRectInView" Class="double">[-469.91887456037523, -132.10000000000002, 1440.6377491207504, 675.2]</P>
         </Object>
-        <Object ObjectID="30">
+        <Object ObjectID="32">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16747,7 +16768,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-1070.7771503389863, -213.29566953655831]</P>
           <P Name="SceneRectInView" Class="double">[-1070.7771503389863, -213.29566953655831, 2250.9964830011722, 1055.0]</P>
         </Object>
-        <Object ObjectID="31">
+        <Object ObjectID="33">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16757,7 +16778,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-883.22224904029622, 34.379901960784196]</P>
           <P Name="SceneRectInView" Class="double">[-883.22224904029622, 34.379901960784196, 2266.4444980805924, 1062.2401960784316]</P>
         </Object>
-        <Object ObjectID="32">
+        <Object ObjectID="34">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16767,7 +16788,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-470.31887456037521, -191.70422039859324]</P>
           <P Name="SceneRectInView" Class="double">[-470.31887456037521, -191.70422039859324, 1440.6377491207504, 675.2]</P>
         </Object>
-        <Object ObjectID="33">
+        <Object ObjectID="35">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16777,7 +16798,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-888.32264441532766, 34.208112084224013]</P>
           <P Name="SceneRectInView" Class="double">[-888.32264441532766, 34.208112084224013, 2275.0, 1066.25]</P>
         </Object>
-        <Object ObjectID="34">
+        <Object ObjectID="36">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16787,7 +16808,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-329.30739546697924, -2.5500000000000114]</P>
           <P Name="SceneRectInView" Class="double">[-329.30739546697924, -2.5500000000000114, 1200.5314576006251, 562.66666666666663]</P>
         </Object>
-        <Object ObjectID="35">
+        <Object ObjectID="37">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16797,7 +16818,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-51.804007682720147, -43.180808658639961]</P>
           <P Name="SceneRectInView" Class="double">[-51.804007682720147, -43.180808658639961, 711.2, 675.2]</P>
         </Object>
-        <Object ObjectID="36">
+        <Object ObjectID="38">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16807,7 +16828,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-369.71385008204379, 73.901401277066952]</P>
           <P Name="SceneRectInView" Class="double">[-369.71385008204379, 73.901401277066952, 723.83707865168549, 687.19740650396238]</P>
         </Object>
-        <Object ObjectID="37">
+        <Object ObjectID="39">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16817,7 +16838,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-5.3219242125984749, -71.541113610798647]</P>
           <P Name="SceneRectInView" Class="double">[-5.3219242125984749, -71.541113610798647, 355.6, 337.6]</P>
         </Object>
-        <Object ObjectID="38">
+        <Object ObjectID="40">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16827,7 +16848,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[28.0, -133.0]</P>
           <P Name="SceneRectInView" Class="double">[28.0, -133.0, 444.5, 422.0]</P>
         </Object>
-        <Object ObjectID="39">
+        <Object ObjectID="41">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16837,7 +16858,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-1941.7212121212124, 18.281212121212093]</P>
           <P Name="SceneRectInView" Class="double">[-1941.7212121212124, 18.281212121212093, 4383.4424242424247, 2054.4375757575758]</P>
         </Object>
-        <Object ObjectID="40">
+        <Object ObjectID="42">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16847,7 +16868,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[793.1779725609756, 539.81549433797909]</P>
           <P Name="SceneRectInView" Class="double">[793.1779725609756, 539.81549433797909, 371.68311737804879, 352.86901132404182]</P>
         </Object>
-        <Object ObjectID="41">
+        <Object ObjectID="43">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16857,7 +16878,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-518.21116892177861, 193.16727272727258]</P>
           <P Name="SceneRectInView" Class="double">[-518.21116892177861, 193.16727272727258, 5698.2545454545461, 2670.6654545454548]</P>
         </Object>
-        <Object ObjectID="42">
+        <Object ObjectID="44">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -16867,19 +16888,9 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[-1305.2871486208169, -161.43967282808035]</P>
           <P Name="SceneRectInView" Class="double">[-1305.2871486208169, -161.43967282808035, 3033.3333333333335, 1421.6666666666667]</P>
         </Object>
-        <Object ObjectID="43">
-          <P Name="IsActive" Class="logical">0</P>
-          <P Name="IsTabbed" Class="logical">0</P>
-          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
-          <P Name="LoadSaveID" Class="char">6486</P>
-          <P Name="Extents" Class="double">[889.0, 844.0]</P>
-          <P Name="ZoomFactor" Class="double">2.0</P>
-          <P Name="Offset" Class="double">[-104.68112676901967, -111.21355201273934]</P>
-          <P Name="SceneRectInView" Class="double">[-104.68112676901967, -111.21355201273934, 444.5, 422.0]</P>
-        </Object>
       </Array>
       <Array PropName="DockComponentsInfo" Type="Simulink.DockComponentInfo" Dimension="1*3">
-        <Object ObjectID="44">
+        <Object ObjectID="45">
           <P Name="Type" Class="char">GLUE2:DDG Component</P>
           <P Name="ID" Class="char">SymbolManager</P>
           <P Name="Visible" Class="logical">0</P>
@@ -16888,19 +16899,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Floating" Class="logical">0</P>
           <P Name="DockPosition" Class="char">Right</P>
           <P Name="Width" Class="int32">254</P>
-          <P Name="Height" Class="int32">886</P>
-          <P Name="Minimized" Class="char">Unset</P>
-        </Object>
-        <Object ObjectID="45">
-          <P Name="Type" Class="char">GLUE2:PropertyInspector</P>
-          <P Name="ID" Class="char">Property Inspector</P>
-          <P Name="Visible" Class="logical">0</P>
-          <P Name="CreateCallback" Class="char"/>
-          <P Name="UserData" Class="char"/>
-          <P Name="Floating" Class="logical">0</P>
-          <P Name="DockPosition" Class="char">Right</P>
-          <P Name="Width" Class="int32">640</P>
-          <P Name="Height" Class="int32">480</P>
+          <P Name="Height" Class="int32">877</P>
           <P Name="Minimized" Class="char">Unset</P>
         </Object>
         <Object ObjectID="46">
@@ -16916,8 +16915,20 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Height" Class="int32">480</P>
           <P Name="Minimized" Class="char">Unset</P>
         </Object>
+        <Object ObjectID="47">
+          <P Name="Type" Class="char">GLUE2:PropertyInspector</P>
+          <P Name="ID" Class="char">Property Inspector</P>
+          <P Name="Visible" Class="logical">0</P>
+          <P Name="CreateCallback" Class="char"/>
+          <P Name="UserData" Class="char"/>
+          <P Name="Floating" Class="logical">0</P>
+          <P Name="DockPosition" Class="char">Right</P>
+          <P Name="Width" Class="int32">640</P>
+          <P Name="Height" Class="int32">480</P>
+          <P Name="Minimized" Class="char">Unset</P>
+        </Object>
       </Array>
-      <P Name="WindowState" Class="char">AAAA/wAAAAD9AAAAAwAAAAAAAAE0AAADifwCAAAABPsAAAAWAEQAbwBjAGsAVwBpAGQAZwBlAHQAMwEAAAAxAAAB+AAAAAAAAAAA+wAAABYARABvAGMAawBXAGkAZABnAGUAdAA0AAAAAAD/////AAAAAAAAAAD8AAAAeQAAA4kAAAAAAP////oAAAABAgAAAAL7AAAAUgBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0AcABvAG4AZQBuAHQALwBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0AcABvAG4AZQBuAHQAAAAAAP////8AAABjAP////sAAAB2AEwAaQBiAHIAYQByAHkAQgByAG8AdwBzAGUAcgAyACAATABpAGIAcgBhAHIAeQBCAHIAbwB3AHMAZQByAFMAdAB1AGQAaQBvAEMAbwBtAHAAbwBuAGUAbgB0AC8ATQBpAHMAYwBlAGwAbABhAG4AZQBvAHUAcwAAAAAA/////wAAAAAAAAAA+wAAAGAAUwBpAG0AdQBsAGkAbgBrADoARQBkAGkAdABvAHIAOgBSAGUAZgBlAHIAZQBuAGMAZQBkAEYAaQBsAGUAcwAvAFIAZQBmAGUAcgBlAG4AYwBlAGQAIABGAGkAbABlAHMAAAAAAP////8AAACMAP///wAAAAEAAAEwAAADkvwCAAAAAvsAAABUAEcATABVAEUAMgA6AFAAcgBvAHAAZQByAHQAeQBJAG4AcwBwAGUAYwB0AG8AcgAvAFAAcgBvAHAAZQByAHQAeQAgAEkAbgBzAHAAZQBjAHQAbwByAAAAAHkAAAGsAAABrAD////7AAAAQgBHAEwAVQBFADIAOgBEAEQARwAgAEMAbwBtAHAAbwBuAGUAbgB0AC8AUwB5AG0AYgBvAGwATQBhAG4AYQBnAGUAcgAAAAB5AAADkgAAACAA////AAAAAwAAAAAAAAAA/AEAAAAB+/////8AAAAAAP////8AAAFZAP///wAAA58AAAOJAAAAAQAAAAIAAAABAAAAAvwAAAAA</P>
+      <P Name="WindowState" Class="char">AAAA/wAAAAD9AAAAAwAAAAAAAAE0AAADifwCAAAABPsAAAAWAEQAbwBjAGsAVwBpAGQAZwBlAHQAMwEAAAAxAAAB+AAAAAAAAAAA+wAAABYARABvAGMAawBXAGkAZABnAGUAdAA0AAAAAAD/////AAAAAAAAAAD8AAAAeQAAA4kAAAAAAP////oAAAABAgAAAAL7AAAAUgBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0AcABvAG4AZQBuAHQALwBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0AcABvAG4AZQBuAHQAAAAAAP////8AAABjAP////sAAAB2AEwAaQBiAHIAYQByAHkAQgByAG8AdwBzAGUAcgAyACAATABpAGIAcgBhAHIAeQBCAHIAbwB3AHMAZQByAFMAdAB1AGQAaQBvAEMAbwBtAHAAbwBuAGUAbgB0AC8ATQBpAHMAYwBlAGwAbABhAG4AZQBvAHUAcwAAAAAA/////wAAAAAAAAAA+wAAAGAAUwBpAG0AdQBsAGkAbgBrADoARQBkAGkAdABvAHIAOgBSAGUAZgBlAHIAZQBuAGMAZQBkAEYAaQBsAGUAcwAvAFIAZQBmAGUAcgBlAG4AYwBlAGQAIABGAGkAbABlAHMAAAAAAP////8AAACMAP///wAAAAEAAAEwAAADkvwCAAAAAvsAAABUAEcATABVAEUAMgA6AFAAcgBvAHAAZQByAHQAeQBJAG4AcwBwAGUAYwB0AG8AcgAvAFAAcgBvAHAAZQByAHQAeQAgAEkAbgBzAHAAZQBjAHQAbwByAAAAAHkAAAGsAAABrAD////7AAAAQgBHAEwAVQBFADIAOgBEAEQARwAgAEMAbwBtAHAAbwBuAGUAbgB0AC8AUwB5AG0AYgBvAGwATQBhAG4AYQBnAGUAcgAAAAB5AAADkgAAACAA////AAAAAwAAA58AAADQ/AEAAAAB+/////8AAAAAAP////8AAAFZAP///wAAB0IAAAOSAAAAAQAAAAIAAAABAAAAAvwAAAAA</P>
       <Array PropName="PersistedApps" Type="Cell" Dimension="0*1"/>
       <P Name="WindowUuid" Class="char">fce8fafb-6091-4534-bfc0-cb65ee7bd5bc</P>
     </Object>

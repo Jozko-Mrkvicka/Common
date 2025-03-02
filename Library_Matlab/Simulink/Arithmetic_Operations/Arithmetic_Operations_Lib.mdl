@@ -40,8 +40,8 @@ __MWOPC_PART_BEGIN__ /metadata/coreProperties.xml
   <dcterms:created xsi:type="dcterms:W3CDTF">2018-11-25T03:03:21Z</dcterms:created>
   <dc:creator>uzivatel</dc:creator>
   <cp:lastModifiedBy>Jozko Mrkvicka</cp:lastModifiedBy>
-  <dcterms:modified xsi:type="dcterms:W3CDTF">2025-02-28T05:45:14Z</dcterms:modified>
-  <cp:revision>15.103</cp:revision>
+  <dcterms:modified xsi:type="dcterms:W3CDTF">2025-03-02T19:03:29Z</dcterms:modified>
+  <cp:revision>15.104</cp:revision>
   <cp:version>R2023a</cp:version>
 </cp:coreProperties>
 
@@ -115,7 +115,7 @@ __MWOPC_PART_BEGIN__ /simulink/blockdiagram.xml
     <ConfigManagerSettings>
       <P Name="ModifiedByFormat">%&lt;Auto&gt;</P>
       <P Name="ModifiedDateFormat">%&lt;Auto&gt;</P>
-      <P Name="ModelVersionFormat">%&lt;AutoIncrement:15.103&gt;</P>
+      <P Name="ModelVersionFormat">%&lt;AutoIncrement:15.104&gt;</P>
     </ConfigManagerSettings>
     <EditorSettings>
       <P Name="LibraryLinkDisplay">user</P>
@@ -885,8 +885,8 @@ __MWOPC_PART_BEGIN__ /simulink/configSetInfo.xml
 __MWOPC_PART_BEGIN__ /simulink/modelDictionary.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <MF0 version="1.1" defaultPackage="slid" packageUris="http://schema.mathworks.com/mf0/slid/R2023a_20220628">
-  <System type="System" uuid="2612ad93-6611-4a28-8ea4-662c198695bd">
-    <Interface type="Interface" uuid="0f56b79e-2ad8-4202-8913-f38735e757e7"/>
+  <System type="System" uuid="ac3d5dcc-df6b-4033-a2ec-cf225bc59fea">
+    <Interface type="Interface" uuid="0efee8e5-600e-4b5e-a954-1558644d8233"/>
   </System>
 </MF0>
 __MWOPC_PART_BEGIN__ /simulink/plugins/SimscapeModelParametersPlugin.xml
@@ -41625,11 +41625,10 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6559.xml
 <?xml version="1.0" encoding="utf-8"?>
 <System>
   <P Name="Location">[29, 0, 1011, 1080]</P>
-  <P Name="Open">on</P>
   <P Name="PaperType">usletter</P>
   <P Name="PaperUnits">inches</P>
   <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
-  <P Name="ZoomFactor">125</P>
+  <P Name="ZoomFactor">157</P>
   <Block BlockType="Inport" Name="A(4b)" SID="6560">
     <P Name="Position">[1185, 2103, 1215, 2117]</P>
     <P Name="ZOrder">100000</P>
@@ -41734,7 +41733,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6559.xml
     <P Name="OutDataTypeStr">boolean</P>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">b2</P>
+        <P Name="Name">b02</P>
       </Port>
     </PortProperties>
   </Block>
@@ -41789,7 +41788,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6559.xml
     <P Name="OutDataTypeStr">boolean</P>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">b3</P>
+        <P Name="Name">b03</P>
       </Port>
     </PortProperties>
   </Block>
@@ -41844,7 +41843,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6559.xml
     <P Name="OutDataTypeStr">boolean</P>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">b1</P>
+        <P Name="Name">b01</P>
       </Port>
     </PortProperties>
   </Block>
@@ -41899,7 +41898,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6559.xml
     <P Name="OutDataTypeStr">boolean</P>
     <PortProperties>
       <Port Type="out" Index="1">
-        <P Name="Name">b0</P>
+        <P Name="Name">b00</P>
       </Port>
     </PortProperties>
   </Block>
@@ -41940,7 +41939,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6559.xml
     <P Name="Dst">6636#in:2</P>
   </Line>
   <Line>
-    <P Name="Name">b2</P>
+    <P Name="Name">b02</P>
     <P Name="FontSize">6</P>
     <P Name="ZOrder">227</P>
     <P Name="Labels">[-1, 0]</P>
@@ -41949,7 +41948,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6559.xml
     <P Name="Dst">6562#in:2</P>
   </Line>
   <Line>
-    <P Name="Name">b1</P>
+    <P Name="Name">b01</P>
     <P Name="FontSize">6</P>
     <P Name="ZOrder">226</P>
     <P Name="Labels">[-1, 0]</P>
@@ -42070,7 +42069,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6559.xml
     <P Name="Dst">6628#in:1</P>
   </Line>
   <Line>
-    <P Name="Name">b3</P>
+    <P Name="Name">b03</P>
     <P Name="FontSize">6</P>
     <P Name="ZOrder">228</P>
     <P Name="Labels">[-1, 0]</P>
@@ -42122,7 +42121,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6559.xml
     </Branch>
   </Line>
   <Line>
-    <P Name="Name">b0</P>
+    <P Name="Name">b00</P>
     <P Name="FontSize">6</P>
     <P Name="ZOrder">225</P>
     <P Name="Labels">[-1, 0]</P>
@@ -42201,7 +42200,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6559.xml
     <P Name="BackgroundColor">[0.960784, 0.960784, 1.000000]</P>
     <P Name="DropShadow">on</P>
     <P Name="AnnotationType">area_annotation</P>
-    <P Name="ZOrder">867</P>
+    <P Name="ZOrder">872</P>
     <P Name="FontSize">7</P>
   </Annotation>
   <Annotation SID="6661">
@@ -42216,7 +42215,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_6559.xml
     <P Name="BackgroundColor">[0.901961, 0.901961, 1.000000]</P>
     <P Name="DropShadow">on</P>
     <P Name="AnnotationType">area_annotation</P>
-    <P Name="ZOrder">869</P>
+    <P Name="ZOrder">874</P>
     <P Name="FontSize">7</P>
   </Annotation>
   <Annotation SID="6660">
@@ -42261,7 +42260,7 @@ p, li { white-space: pre-wrap; }
     <P Name="BackgroundColor">[0.901961, 0.901961, 1.000000]</P>
     <P Name="DropShadow">on</P>
     <P Name="AnnotationType">area_annotation</P>
-    <P Name="ZOrder">870</P>
+    <P Name="ZOrder">875</P>
     <P Name="FontSize">7</P>
   </Annotation>
   <Annotation SID="6657">
@@ -42306,7 +42305,7 @@ p, li { white-space: pre-wrap; }
     <P Name="BackgroundColor">[0.901961, 0.901961, 1.000000]</P>
     <P Name="DropShadow">on</P>
     <P Name="AnnotationType">area_annotation</P>
-    <P Name="ZOrder">871</P>
+    <P Name="ZOrder">876</P>
     <P Name="FontSize">7</P>
   </Annotation>
   <Annotation SID="6654">
@@ -42321,7 +42320,7 @@ p, li { white-space: pre-wrap; }
     <P Name="BackgroundColor">[0.901961, 0.901961, 1.000000]</P>
     <P Name="DropShadow">on</P>
     <P Name="AnnotationType">area_annotation</P>
-    <P Name="ZOrder">868</P>
+    <P Name="ZOrder">873</P>
     <P Name="FontSize">7</P>
   </Annotation>
 </System>
@@ -42330,7 +42329,8 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
 <?xml version="1.0" encoding="utf-8"?>
 <System>
   <P Name="Location">[29, 0, 1011, 1080]</P>
-  <P Name="ZoomFactor">150</P>
+  <P Name="Open">on</P>
+  <P Name="ZoomFactor">142</P>
   <P Name="ReportName">simulink-default.rpt</P>
   <P Name="SIDHighWatermark">6680</P>
   <Block BlockType="SubSystem" Name="Bit_Adder" SID="3131">
@@ -42419,22 +42419,22 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
         <Object ObjectID="5">
           <P Name="IsActive" Class="logical">1</P>
           <P Name="IsTabbed" Class="logical">1</P>
-          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
-          <P Name="LoadSaveID" Class="char">6559</P>
+          <P Name="ViewObjType" Class="char">SimulinkTopLevel</P>
+          <P Name="LoadSaveID" Class="char">0</P>
           <P Name="Extents" Class="double">[942.0, 844.0]</P>
-          <P Name="ZoomFactor" Class="double">1.25</P>
-          <P Name="Offset" Class="double">[1081.1127840548438, 1921.4013459207824]</P>
-          <P Name="SceneRectInView" Class="double">[1081.1127840548438, 1921.4013459207824, 753.6, 675.2]</P>
+          <P Name="ZoomFactor" Class="double">1.4165110163543631</P>
+          <P Name="Offset" Class="double">[464.99287893842137, -4.415085112497195]</P>
+          <P Name="SceneRectInView" Class="double">[464.99287893842137, -4.415085112497195, 665.01424212315726, 595.83017022499439]</P>
         </Object>
         <Object ObjectID="6">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
-          <P Name="ViewObjType" Class="char">SimulinkTopLevel</P>
-          <P Name="LoadSaveID" Class="char">0</P>
+          <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
+          <P Name="LoadSaveID" Class="char">6559</P>
           <P Name="Extents" Class="double">[942.0, 844.0]</P>
-          <P Name="ZoomFactor" Class="double">1.5</P>
-          <P Name="Offset" Class="double">[503.45701555231716, 53.63486381265762]</P>
-          <P Name="SceneRectInView" Class="double">[503.45701555231716, 53.63486381265762, 628.0, 562.66666666666663]</P>
+          <P Name="ZoomFactor" Class="double">1.5683835161004906</P>
+          <P Name="Offset" Class="double">[1144.6673618708971, 1984.433157822757]</P>
+          <P Name="SceneRectInView" Class="double">[1144.6673618708971, 1984.433157822757, 600.61840125820572, 538.13368435448581]</P>
         </Object>
         <Object ObjectID="7">
           <P Name="IsActive" Class="logical">0</P>
